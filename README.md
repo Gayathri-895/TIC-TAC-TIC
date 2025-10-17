@@ -133,7 +133,7 @@ Do you want to play again? (1 = Yes / 0 = No):
 
 ## 👨‍💻 Author
 
-**Cheekoti Gayathir**
+**Cheekoti Gayathri**
 📧 [GitHub Profile](https://github.com/gayathri-895)
 
 ---
@@ -148,3 +148,4 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 Would you like me to also include a **`LICENSE` file (MIT License)** and a **`CONTRIBUTING.md`** to make your GitHub repo look more professional?
 ```
+
